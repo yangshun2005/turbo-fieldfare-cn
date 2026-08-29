@@ -3,9 +3,9 @@
 > **[中文化] turbo-fieldfare**
 >
 > 此项目是 [drumih/turbo-fieldfare](https://github.com/drumih/turbo-fieldfare) 的中文翻译版本。
-> - 原项目 Stars: 0
-> - 主语言: 
-> - 许可证: 
+> - 原项目 Stars: 6483
+> - 主语言: Swift
+> - 许可证: Apache-2.0
 > - 翻译日期: 2026-08-30
 > - 原始 README: [README_en.md](README_en.md)
 >
